@@ -32,3 +32,14 @@ Project Deliverables
 Project Outcome
 
 The project demonstrates the use of Excel to analyse logistics operations and communicate operational insights through visual dashboards.
+
+
+## Dashboard Previews
+
+### Fleet and Driver Performance
+
+![Fleet and Driver Performance](fleet_driver_performance_sunday_nwobi.png)
+
+### Logistics Operations – Executive Overview
+
+![Logistics Operations Executive Overview](logistics_operations_sunday_nwobi.png)
