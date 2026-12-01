@@ -34,4 +34,4 @@ The project demonstrates how Excel can be used to analyse sales performance and 
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](Sales-Performance-Dashboard.png)
+![Sales Performance Dashboard](Sales_perfomance_Dashboard_by_Sunday_Ikechukwu_Nwobi.png)
