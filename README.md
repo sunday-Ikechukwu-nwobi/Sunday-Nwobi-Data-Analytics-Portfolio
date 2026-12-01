@@ -45,3 +45,25 @@ Connect With Me
 I am open to professional opportunities, collaborations, and projects where data can be used to solve business problems and drive better decisions.
 
 GitHub: "Sunday Ikechukwu Nwobi" (https://github.com/Sunday-Ikechukwu-nwobi)
+
+Portfolio Projects
+
+Explore my practical data analytics projects below:
+
+1. Employee Data Cleaning and Analysis
+
+"View Employee Data Analysis" (01-Employee-Data-Analysis/)
+
+2. Sales Performance Analysis and Dashboard
+
+"View Sales Performance Project" (02-Sales-Performance-Analysis/)
+
+3. Logistics Operations Analysis
+
+"View Logistics Operations Project" (03-Logistics-Operations-Analysis/)
+
+---
+
+Portfolio Status
+
+This portfolio is continuously being updated with practical projects, analytical solutions, and demonstrations of my technical skills.
