@@ -30,3 +30,8 @@ Skills Demonstrated
 Project Outcome
 
 The project demonstrates how Excel can be used to analyse sales performance and present business insights through an interactive dashboard.
+
+
+## Dashboard Preview
+
+![Sales Performance Dashboard](Sales-Performance-Dashboard.png)
