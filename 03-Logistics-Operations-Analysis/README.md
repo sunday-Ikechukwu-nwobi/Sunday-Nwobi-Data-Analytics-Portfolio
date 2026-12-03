@@ -43,3 +43,12 @@ The project demonstrates the use of Excel to analyse logistics operations and co
 ### Logistics Operations – Executive Overview
 
 ![Logistics Operations Executive Overview](logistics_operations_sunday_nwobi.png)
+
+
+---
+
+## Project Workbook
+
+The complete Excel workbook containing the logistics data analysis, calculations, and dashboards is available below.
+
+📊 **[View and Download Logistics Operations Analysis Workbook](https://docs.google.com/spreadsheets/d/1dRnYythh0ed7ECuBtGiLbH9pDx6ANV3m/edit?usp=drivesdk&ouid=102210051196450189045&rtpof=true&sd=true)**
